@@ -1,0 +1,32 @@
+# Local resources and credentials
+.local/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Generated / temporary research output (keep the directory)
+/output/**
+!/output/.gitkeep
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Model weights and checkpoints
+*.safetensors
+*.ckpt
+pytorch_model*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
