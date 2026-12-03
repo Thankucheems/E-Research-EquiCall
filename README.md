@@ -12,7 +12,7 @@
 | `data/` | 关键实验结果及复现信息 |
 | `reference/` | 外部调研、相关工作代码与复现记录 |
 
-维护约定见 [AGENTS.md](AGENTS.md)，当前为待负责人审阅的初稿。
+维护约定见 [AGENTS.md](AGENTS.md)。
 空目录使用 `.gitkeep` 保留；`output/` 内容默认不进入 Git。关键结果经核验后整理到 `data/`。
 
 ## 协作
